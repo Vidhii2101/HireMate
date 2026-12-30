@@ -29,7 +29,7 @@ HireMate is an AI-powered interview preparation platform designed to help job se
 - MySQL
 
 **AI Integration**
-- LLM/API-based question generation and answer evaluation
+- API-based question generation and answer evaluation
 
 ## Project Structure
 
